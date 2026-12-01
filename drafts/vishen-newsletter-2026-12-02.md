@@ -59,7 +59,7 @@ That's all a lofty question is. A question that assumes the life you want is alr
 
 If you've never tried this before, I recorded a full 30-minute video that walks you through the whole Lofty Questions protocol, and wrote a guide with starter questions for every area of your life.
 
-[▶ Watch the Lofty Questions video] · [Read the guide]
+[▶ Watch the Lofty Questions video](https://www.youtube.com/watch?v=II8NEjZCGCQ) · [Read the guide]
 
 **Your five questions for 2027**
 
@@ -128,5 +128,5 @@ Vishen
 1. **Access:** is Custom available to free accounts, or members only (Omvana members / Mindvalley members with meditations)? If members only, add one line: "Custom is part of Omvana membership" and point the CTA to the join flow.
 2. **Test the prompt in step 3:** paste five lofty questions into the assistant and confirm it builds them into the meditation as described.
 3. **Voice options:** confirm the wording ("soft or deep, gentle or grounding") matches the voice/tone choices in the app.
-4. **Links:** omvana.com/custom (CTA), Lofty Questions YouTube video (May 6, 2026 issue), Lofty Questions guide (blog version of Apr 15, 2026 issue).
+4. **Links:** omvana.com/custom (CTA, needs UTM) and Lofty Questions guide (blog version of Apr 15, 2026 issue). Video link added: https://www.youtube.com/watch?v=II8NEjZCGCQ (title and length not verified; copy says "30-minute" per the May 6 issue).
 5. **UTM:** `utm_source=email_campaign_daily_vlnl_dec2&utm_content=content_vlnl&utm_medium=lp&utm_campaign=<TBC: omvana>`
