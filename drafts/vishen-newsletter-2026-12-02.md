@@ -1,19 +1,19 @@
-# Vishen's Newsletter: Dec 2, 2026 (DRAFT v5)
+# Vishen's Newsletter: Dec 2, 2026 (DRAFT v6)
 
-Angle: Year-end reflection → don't set resolutions for 2027, ask lofty questions → plant them in meditation on Omvana.
-Built only on what Omvana offers today (omvana.com, checked Dec 1, 2026): 6-Phase Meditation is one of six sessions that play in full with a free account; on iPhone, a live mixer adds a soundscape or frequency (e.g. 528 Hz) under the voice (members). There is NO custom-meditation creator on Omvana yet.
-Sources: Apr 15, 2026 newsletter (Lofty Questions guide, 40th birthday story, "do your Lofty Questions… during the Six Phase"), May 6, 2026 newsletter (30-minute Lofty Questions video, "I ask myself 27 Lofty Questions every morning").
+Angle: Year-end reflection → don't set resolutions for 2027, ask lofty questions → turn them into your own meditation on Omvana.
+Product (omvana.com/custom, confirmed by Ramya Dec 2, 2026): "Make one with the assistant": say how you feel, the assistant writes a meditation (or a song) and records it in the voice and tone you choose (e.g. "Visualization · 9 min · Deep, male", with a Script view). "Made by you": record one in your own voice, or upload one.
+Sources: Apr 15, 2026 newsletter (Lofty Questions guide, 40th birthday story, ask in meditation), May 6, 2026 newsletter (30-minute Lofty Questions video, 27 questions every morning).
 
 ---
 
 **Sub (pick one):**
 - A: Don't set a resolution for 2027. Ask a question instead.
 - B: The questions I'm taking into 2027
-- C: Why my New Year's resolutions never worked (and what did)
+- C: Your 2027, in a meditation made just for you
 
-**Preheader:** Five questions, one meditation, a few minutes each morning. Here's how I'm getting ready for 2027.
+**Preheader:** Five questions, a meditation built around them, and a few minutes each morning until New Year's Day.
 
-**BLOG TITLE:** Lofty Questions for 2027: A Better Way to Set Your Intentions for the New Year
+**BLOG TITLE:** Lofty Questions for 2027: Turn Your Intentions Into Your Own Meditation
 
 ---
 
@@ -57,15 +57,13 @@ Ask *"Why do I have so much energy every day?"* and your brain doesn't argue. It
 
 That's all a lofty question is. A question that assumes the life you want is already on its way, and lets your mind go find the evidence.
 
-If you've never tried this before, I recorded a full 30-minute video walking you through the whole Lofty Questions protocol, and wrote a guide with starter questions for every area of your life.
+If you've never tried this before, I recorded a full 30-minute video that walks you through the whole Lofty Questions protocol, and wrote a guide with starter questions for every area of your life.
 
 [▶ Watch the Lofty Questions video] · [Read the guide]
 
 **Your five questions for 2027**
 
-So here's what I'd love you to do this December, instead of writing another list of resolutions.
-
-Write five lofty questions. One for each area of your life:
+So this December, instead of writing another list of resolutions, write five lofty questions. One for each area of your life:
 
 - **Health:** *Why do I wake up every morning full of energy and vitality?*
 - **Love:** *Why am I always surrounded by people who love and support me?*
@@ -73,48 +71,62 @@ Write five lofty questions. One for each area of your life:
 - **Abundance:** *Why do I have more money than I need?*
 - **Growth:** *Why do the right teachers and ideas always find me at the right time?*
 
-Borrow these. Or better, write your own. Make each one lift you, look forward, and feel true to you. Ask it with *why*, never *how*. *How* gives you a to-do list. *Why* tells your mind it's already true.
+Borrow these. Or better, write your own. Make each one lift you, look forward, and feel true to you. And always ask *why*, never *how*. *How* gives you a to-do list. *Why* tells your mind it's already true.
 
 **The step almost everyone skips**
 
 Here's the part most people miss.
 
-Writing your questions down is not enough. Where you ask them matters.
+Writing your questions down is not enough. *Where* you ask them matters.
 
-When you're relaxed, in what neuroscientists call the alpha brainwave state, your subconscious is far more open to new ideas. It's the same reason a hypnotist relaxes you first. José Silva built the entire Silva Method around this.
+When you're deeply relaxed, in what neuroscientists call the alpha brainwave state, your subconscious is far more open to new ideas. It's the same reason a hypnotist relaxes you first. José Silva built the entire Silva Method around this.
 
-So I don't ask my questions while rushing through emails. I ask them in meditation.
+That's why I don't ask my questions while rushing through emails. I ask them in meditation.
 
-Specifically, I ask them during the 6-Phase Meditation, in the phase where you picture your future. It's the moment your mind is already imagining the life ahead. So I drop my questions in, one at a time, feel each one, and let it go.
+But I know that's the hard part. Relaxing deeply, remembering five questions, and holding each one with feeling, all at the same time? Most people give up on day two.
 
-That's it. A few minutes. Every morning.
+**Now imagine a meditation made around your questions**
 
-**How to do it, starting today**
+Imagine pressing play each night and being gently guided down into stillness. Your breath slows. Your body softens. And then, in that quiet place, a calm voice asks *your* questions. The ones you wrote. About *your* health, *your* relationships, *your* 2027.
 
-1. **Write your five questions** on paper or in your phone.
-2. **Open the 6-Phase Meditation on Omvana.** It's free. Just create a free account.
-3. **When you reach the future phase, ask each question once.** Say it with feeling. Don't force an answer. Then let it go and carry on.
-4. **Do it every morning between now and New Year's Day.** Keep a tiny log of every small sign that a question is being answered: a conversation, an idea, a moment you stayed calm when you normally wouldn't.
+Not a meditation recorded for millions of people. One made for you.
 
-*(If you're on iPhone, you can even layer a soundscape or a 528 Hz frequency underneath, and make it feel like your own.)*
+You can now create exactly that on Omvana.
+
+**Here's how:**
+
+1. **Write your five lofty questions** for 2027.
+2. **Go to Omvana, open Custom, and tap "Make one with the assistant."**
+3. **Tell it what you want 2027 to feel like, and share your questions.** For example: *"Create a calming meditation for the new year that relaxes me deeply and then asks me these five lofty questions."*
+4. **Choose the voice and tone you love.** Soft or deep. Gentle or grounding. The assistant writes your meditation and records it for you, and you can read the script before you listen.
+5. **Listen every night before sleep, or first thing in the morning, from now until New Year's Day.**
+
+And if you want to go one step further, you can record it in your own voice. There's something powerful about hearing yourself ask: *Why does my life keep getting better?*
+
+**Keep a tiny log**
+
+Every time something small shows up that feels like an answer, write it down. A conversation. An idea. A moment you stayed calm when you normally wouldn't.
+
+José Silva found that when you notice and give thanks for these small synchronicities, they grow.
 
 By the time January 1st arrives, you won't be starting 2027 with a list of promises you're already half-expecting to break.
 
 You'll be starting it with a mind that's spent a month looking for the life you want, and already finding pieces of it.
 
-[🎧 Start the 6-Phase Meditation free on Omvana]
+[🎧 Create my 2027 meditation on Omvana]
 
 With love,
 Vishen
 
 [VISHEN SIGN OFF]
 
-**P.S.** Which question are you taking into 2027? Leave it in the comments on the blog version of this newsletter. I'd love to read them, and seeing other people's questions might just spark yours.
+**P.S.** Which question are you taking into 2027? Leave it in the comments on the blog version of this newsletter. I'd love to read them, and other people's questions might just spark yours.
 
 ---
 
 ## Open items
-1. **Product reality:** Omvana has no custom-meditation creator today. If the product team can ship the "create your Lofty Questions meditation" feature before this sends, swap the "How to do it" section and CTA for it. Otherwise this version only uses what's live.
-2. **Links:** 6-Phase Meditation on Omvana (deep link), Lofty Questions YouTube video (May 6, 2026 issue), Lofty Questions guide (blog version of Apr 15, 2026 issue).
-3. **Check:** that 6-Phase still plays in full with a free account (site lists it under the free account tier), and the live mixer wording (members, iPhone only).
-4. **UTM:** `utm_source=email_campaign_daily_vlnl_dec2&utm_content=content_vlnl&utm_medium=lp&utm_campaign=<TBC: omvana>`
+1. **Access:** is Custom available to free accounts, or members only (Omvana members / Mindvalley members with meditations)? If members only, add one line: "Custom is part of Omvana membership" and point the CTA to the join flow.
+2. **Test the prompt in step 3:** paste five lofty questions into the assistant and confirm it builds them into the meditation as described.
+3. **Voice options:** confirm the wording ("soft or deep, gentle or grounding") matches the voice/tone choices in the app.
+4. **Links:** omvana.com/custom (CTA), Lofty Questions YouTube video (May 6, 2026 issue), Lofty Questions guide (blog version of Apr 15, 2026 issue).
+5. **UTM:** `utm_source=email_campaign_daily_vlnl_dec2&utm_content=content_vlnl&utm_medium=lp&utm_campaign=<TBC: omvana>`
