@@ -1,119 +1,98 @@
-# Vishen's Newsletter: Dec 2, 2026 (DRAFT v1)
+# Vishen's Newsletter: Dec 2, 2026 (DRAFT v2)
 
-Source: Campaigns Strategy meeting, Nov 26, 2026 (Vishen, Marisha, Rafay, Jaideep, Ramya)
-Voice reference: Vishen's Newsletter archive (Airtable export), esp. Oct 21 "I Built an AI App in 8 Hours" and Nov 18 "A Letter to My 25-Year-Old Self"
+Source: Campaigns Strategy meeting, Nov 26, 2026, the part where Vishen briefs Ramya on the newsletter:
+"Every single week, rather than just give out a free meditation, we are building a funnel... sometimes a workout, sometimes supplements, sometimes meditation."
+"An example of an attraction offer is: come to Omvana and create a custom 10-minute lofty question meditation customized to you."
+"Being on the Mindvalley list just becomes insanely, insanely valuable."
+
+Voice reference: Apr 15, 2026 "Lofty Questions" and Aug 19, 2025 "Paul McKenna, Free Gift Inside" ("Today, we're doing something different").
 
 ---
 
 **Sub (pick one):**
-- A: I asked AI to audit my supplements. During a meeting.
-- B: What's in your supplement cabinet that you don't need?
-- C: Let's build the next Whoop, not the next MasterClass
+- A: I made you a meditation. Actually, you make it.
+- B: Your own 10-minute meditation, built around one question
+- C: Today, I'm not sending you a newsletter
 
-**Preheader:** By the time the meeting ended, it had gone through my blood work and every supplement I take.
+**Preheader:** Not a meditation for everyone. A meditation built around the one question you're asking this year.
 
-**BLOG TITLE:** Why I'm Building Software That Knows You (Not Just Courses That Teach You)
+**BLOG TITLE:** Create Your Own 10-Minute Lofty Question Meditation (Free on Omvana)
 
 ---
 
-Last week I was in a strategy meeting with my team.
+Today, I'm doing something different.
 
-We were having the conversation every company has at the end of the year. Do we chase a quick win this December? Or do we build something that will matter for the next ten years?
+Normally, my Wednesday letters are ideas. Stories. Things I've learned that I think might help you.
 
-While we talked, I opened my laptop and asked my AI to build me something.
+But last week, sitting with my team, I realised something.
 
-A supplement research analyzer.
+You don't need more ideas from me. You need things you can actually use.
 
-I gave it my latest blood work. I listed every supplement I take. And I asked it one question:
+So starting today, being on this list is going to mean something new. Every week, instead of just words, I want to give you an experience. Sometimes it'll be a meditation. Sometimes a tool for your health. Sometimes a workout.
 
-*Based on the newest research, where am I wasting money, and what might actually help my labs?*
+And this week, it's something I've wanted to build for years.
 
-By the time the meeting ended, it was done.
+**A meditation made just for you.**
 
-It went through my labs. It went through every supplement in my cabinet. It showed me what to keep, what I could probably stop paying for, and where the science is strong versus where it's mostly marketing.
+**First, a quick reminder about lofty questions.**
 
-My team watched it happen on the screen.
+A few months ago, I wrote to you about why I stopped doing affirmations.
 
-And I realised something.
+When you say "I am calm" to yourself and you don't feel calm, a little voice in your head pushes back: *No, you're not.*
 
-**This is what I've wanted to build for twenty years. I just never had the technology. Now I do.**
+Your subconscious can argue with a statement. But it can't argue with a question.
 
-Let me explain.
+Ask yourself, *"Why is it so easy for me to feel calm, even on busy days?"* and your brain doesn't argue. It goes looking for answers. It starts noticing the moments you are calm. And slowly, it starts creating more of them.
 
-**Your health lives in ten different places.**
+That's a lofty question. It changed my body, my business and my life.
 
-Think about where your health information is right now.
+But until now, there was always one problem.
 
-Your sleep is in one app. Your steps are in another. Your meditation is somewhere else. Your supplements are in a kitchen cabinet. Your last blood test is a PDF buried in your inbox.
+**Every meditation was the same for everyone.**
 
-None of them talk to each other.
+You might be asking a question about your health. Someone else is asking about money. Someone else about a relationship they want to heal. But you'd all press play on the exact same audio.
 
-So none of them can see the whole picture of you.
+Not anymore.
 
-Your meditation app doesn't know you slept badly. Your workout doesn't know what supplements you take. Nothing notices that you said you wanted to feel calmer this year, and then checks in with you when you don't.
+**Introducing your own Lofty Question Meditation, on Omvana.**
 
-That's the problem I want to solve.
+Here's how it works:
 
-**What I want to build instead.**
+1. Go to Omvana.
+2. Tell it what you want most right now. More calm. Better health. A deeper relationship. A new chapter at work.
+3. It turns that into your own lofty question.
+4. Then it creates a 10-minute guided meditation built around that question, made just for you.
 
-A few weeks ago, I told you how I built a fitness app in eight hours, using nothing but WhatsApp on my iPhone, after a terrible hotel gym workout in New York.
+No two are the same.
 
-That experiment didn't stop there.
+[👉 Create my free meditation] *(CTA: Omvana URL, TBC)*
 
-We're now building a family of connected apps. Meditation. Fitness. Nutrition. Supplements. Each one great on its own. But together, they learn your goals and help you reach them.
+I'll tell you why this matters to me.
 
-Imagine an app that notices you've skipped two workouts and asks how you're doing. That knows your blood work and suggests what to talk to your doctor about. That builds you a ten-minute meditation around the exact question you're wrestling with this month.
+When we ask the people who come to Omvana what they want most, the number one answer is always the same:
 
-Not a library you scroll through.
+*Help me with my anxiety.*
 
-A companion that pays attention.
+So many of us are carrying more than we let on. And a generic meditation can only go so far. A meditation that speaks to *your* question, in *your* life, goes much deeper.
 
-I said it to my team last week, and I'll say it to you:
+Try it tonight before bed. Listen for a few days in a row, and notice what starts to shift.
 
-**Let's build the next Whoop. Not the next MasterClass.**
-
-**Why I'm choosing the long game.**
-
-When a company gets big, there's a lot of pressure to hit this month's number.
-
-Public companies do this all the time. They make short-term decisions to protect a stock price, even when they know it's not what's best for their customers.
-
-I don't want to run Mindvalley like that.
-
-I would rather build something that serves you for the next ten years than squeeze a little more out of this December.
-
-**So here's my promise for 2027.**
-
-Being on this list should be one of the most valuable things in your inbox.
-
-Not just a weekly letter from me. Over the coming months, we'll start sending you tools you can actually use:
-
-- A ten-minute meditation built around *your* lofty question.
-- The supplement analyzer I just told you about.
-- Workouts that adapt to you, your body, and the equipment you actually have.
-
-All of them things I use myself. And I want your honest feedback on every one.
-
-[👉 Get early access] *(CTA TBC: waitlist URL)*
-
-One small but important note: these tools are here to help you ask better questions, not to replace your doctor. Always talk to a medical professional before you change your supplements or medication.
-
-Let's build this together.
+And then I'd love to hear from you.
 
 With love,
 Vishen
 
 [VISHEN SIGN OFF]
 
-**P.S.** I'd love to know: what's one health question you wish an app could answer for you? Reply to this email or leave a comment on the blog. I read them, and your answers will shape what we build first.
+**P.S.** Reply and tell me the lofty question your meditation gave you. I'll be reading them, and a few of my favourites might make it into a future letter (with your permission, of course).
 
-**P.P.S.** *(Optional, December slot)* [Lifebook / 7 Sacred States line, TBC]
+**P.P.S.** Next week, something for the days when anxiety is louder than usual: seven days of calm, with the track our community voted the best audio of the year, Paul McKenna's Hypnotic Trance Bliss. Keep an eye on your inbox.
 
 ---
 
 ## Open items before this goes to Braze
-1. CTA destination: Vibrantly waitlist? Blink Life? Blog only? The supplement analyzer isn't public yet.
-2. Vishen sign-off on: naming Whoop and MasterClass, and the "promise for 2027" (weekly tools).
-3. Health/legal check on the blood work and supplement claims (disclaimer is included).
-4. P.P.S.: which December campaign gets the plug, if any.
-5. UTM: `utm_source=email_campaign_daily_vlnl_dec2&utm_content=content_vlnl&utm_medium=lp&utm_campaign=<TBC>`
+1. **Omvana link:** Is the custom Lofty Question Meditation live? If not, when? The whole email depends on it. Fallback: a waitlist ("be the first to create yours").
+2. **How it works (steps 1 to 4):** Confirm these match the real product flow (does the user type a goal, pick from a list, or speak?). Does it need an account or app download?
+3. **"Free":** Confirm it's free, and whether there's a limit (one meditation? a trial?). Required for compliance.
+4. **P.P.S. tease:** Confirm the 7 Days of Calm (Paul McKenna) is the Dec 9 issue.
+5. **UTM:** `utm_source=email_campaign_daily_vlnl_dec2&utm_content=content_vlnl&utm_medium=lp&utm_campaign=<TBC: omvana>`
