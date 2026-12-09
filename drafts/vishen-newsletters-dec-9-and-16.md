@@ -112,7 +112,7 @@ Vishen
 
 [VISHEN SIGN OFF]
 
-**P.S.** Habits change what you *do*. But there's something underneath them that changes who you *are*: the state you operate from. Next Friday, Dec 18, I'm going live for seven days to teach you the 7 Sacred States, the framework I've been working on for years. It's completely free. [Save your spot for the 7 Sacred States Challenge]
+**P.S.** Habits change what you *do*. But there's something underneath them that changes who you *are*: the state you operate from. Next Thursday, Dec 17, I'm going live for seven days to teach you the 7 Sacred States, the framework I've been working on for years. It's completely free. [Save your spot for the 7 Sacred States Challenge]
 
 **P.P.S.** Which of these habits are you starting first? Tell me in the comments on the blog. I read them.
 
@@ -126,7 +126,7 @@ Vishen
 ---
 ---
 
-# 2. Wed Dec 16: 7 Sacred States (challenge starts Fri Dec 18)
+# 2. Wed Dec 16: 7 Sacred States (challenge starts Thu Dec 17)
 
 **Why this one:** last year's version of this newsletter (Dec 17, 2025) brought 4,450 sign-ups by itself. Same structure, updated for 2027, with three fixes: the 2025 copy said "enter 2025" and "December 18-24, 2024" by mistake, the book date needs confirming, and Omvana is added.
 
@@ -224,9 +224,9 @@ What if you walked into 2027 differently?
 
 What if you set your goals from Knowingness, Faith and Stillness, instead of exhaustion and fear?
 
-**The 7 Sacred States Challenge · Free · Live with me, Dec 18-24**
+**The 7 Sacred States Challenge · Free · Live with me, Dec 17-23**
 
-Starting this Friday, December 18, I'm going live every day for seven days. One sacred state a day.
+Starting tomorrow, Thursday, December 17, I'm going live every day for seven days. One sacred state a day.
 
 Each day you'll get:
 - **The philosophy:** what the state really means, and why it matters.
@@ -241,11 +241,11 @@ Last December, more than 22,000 people joined me for this challenge. It's comple
 
 [Join the 7 Sacred States Challenge]
 
-**December 18-24 · Live every day at 8 AM LA / 4 PM London · Free**
+**December 17-23 · Live every day at 8 AM LA / 4 PM London · Free**
 
 **Here's my promise**
 
-If you show up for all seven days and do the practices, you will not be the same person on December 24 that you were on December 18.
+If you show up for all seven days and do the practices, you will not be the same person on December 23 that you were on December 17.
 
 The way you think will shift. The way you feel will shift. The way you approach your goals, your relationships and your challenges will shift.
 
@@ -259,7 +259,7 @@ Don't enter 2027 the way you entered 2026.
 
 Enter it unfuckwithable.
 
-I'll see you on Friday.
+I'll see you tomorrow.
 
 With love,
 Vishen
